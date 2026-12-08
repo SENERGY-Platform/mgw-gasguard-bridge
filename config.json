@@ -1,0 +1,15 @@
+{
+  "mqtt_broker": "tcp://localhost:1883",
+  "mqtt_client_id": "mgw-gasguard-bridge",
+  "mqtt_user": "",
+  "mqtt_pw": "",
+  "devices": [],
+  "gasguard_password": "",
+  "http_timeout": "90s",
+  "settle_time": "3s",
+  "max_command_age": "60s",
+  "apply_tolerance": 5,
+  "max_reading": 99999999,
+  "publish_live": true,
+  "debug": false
+}
